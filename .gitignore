@@ -1,0 +1,27 @@
+# OS artifacts
+.DS_Store
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Notebook artifacts
+.ipynb_checkpoints/
+
+# Large course artifacts stay local; track notebooks and certificates only
+Diagnosis/**/data/
+Diagnosis/**/images/
+Diagnosis/**/models/
+Diagnosis/**/public_tests.py
+Diagnosis/**/test_case.py
+Diagnosis/**/test_utils.py
+Diagnosis/**/util.py
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE metadata
+.vscode/
+.idea/
